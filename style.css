@@ -1,0 +1,11 @@
+.ring{animation:ring .5s 3;transform-origin:0 0}@keyframes ring{25%{transform:rotate(-9deg)}75%{transform:rotate(9deg)}}
+.tip{background:var(--yolk);border-radius:6px;padding:10px 16px;font-weight:500;font-size:19px}
+#stage{min-height:150px}.desk{max-height:68%}.chat{width:min(820px,100%);display:grid;gap:6px;overflow-y:auto;min-height:0;padding:4px}.chat .who{font-size:17px}.chat .who b{font-weight:600}
+.ln{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start;background:var(--sand);border-radius:6px;padding:8px 14px 8px 8px;font-size:18px;line-height:1.45;animation:pop .18s;width:100%}.ln i{font-style:normal;font-weight:500;background:var(--ink);color:var(--yolk);border-radius:4px;text-align:center;font-size:16px;line-height:27px}button.ln:not(:disabled):hover{background:var(--yolk)}.ln small{display:block;font-size:15px;line-height:1.45}
+.say.l{left:calc(50% - 150px);max-width:min(270px,46%)}.ln.hit,button.ln.hit:not(:disabled):hover{background:#d9f5c8}.ln.miss{background:#ffd3cf}.ln.meh{background:#e6dfcd}.ln.late{opacity:.85}.safe{font-size:17px;padding:4px 8px}.safe b{background:var(--ink);color:var(--paper);border-radius:4px;padding:2px 10px;font-weight:500;margin-right:6px}
+.btn.red{background:var(--deep)}.btn.red:hover{background:var(--ink)}#acts{justify-content:center}
+.msg{min-height:150px;width:min(760px,100%);text-align:center;font-size:clamp(23px,3vw,34px);line-height:1.4;font-weight:500;display:grid;align-content:center;gap:12px;text-wrap:balance}.why{font-size:20px;font-weight:400;background:#d9f5c8;border-radius:6px;padding:8px 16px}.why.no{background:#ffd3cf}.why b{font-weight:600}
+.help{margin-top:26px;background:var(--ink);color:var(--paper);border-radius:6px;padding:24px 28px}.help ol{margin:12px 0;padding-left:1.4em}.help li{padding:3px 0}.help li::marker{color:var(--yolk);font-weight:600}.help b{color:var(--yolk);font-weight:600}.help .sub{color:#d9d2be;font-size:15px}
+h1 em{font-size:.72em}
+@media(max-width:560px){.ln{font-size:16px;padding:6px 10px 6px 6px;grid-template-columns:27px 1fr;gap:9px}.ln small{font-size:14px}.desk{max-height:74%}#stage{min-height:120px}#play{min-height:0}.acts .btn{font-size:16px;padding:11px 15px}}
+@media(max-width:560px){.say.l{left:8px}}
